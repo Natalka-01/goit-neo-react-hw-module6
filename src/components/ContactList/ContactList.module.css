@@ -1,0 +1,12 @@
+/* src/components/ContactList/ContactList.module.css */
+
+/* ContactList.module.css */
+.list {
+  display: flex;
+  /* CRITICAL: This stacks your contact cards vertically */
+  flex-direction: column; 
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
